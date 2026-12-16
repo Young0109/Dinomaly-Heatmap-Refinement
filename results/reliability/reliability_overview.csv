@@ -1,0 +1,2 @@
+images,defective_images,area_criterion,area_pass_rate,type_accuracy_defects,combined_pass_rate,spearman_area_score_learned,spearman_area_score_simple,combined_ece
+311,237,abs 1 pp,0.7395498392282959,0.9535864978902954,0.707395498392283,0.696583174186472,0.6470127913709554,0.03502013908242142

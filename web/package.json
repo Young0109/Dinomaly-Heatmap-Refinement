@@ -1,0 +1,17 @@
+{
+  "name": "dinomaly-vision",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "lucide-react": "^0.562.0",
+    "@fontsource-variable/inter": "^5.2.5"
+  },
+  "devDependencies": {
+    "vite": "^7.3.0"
+  }
+}

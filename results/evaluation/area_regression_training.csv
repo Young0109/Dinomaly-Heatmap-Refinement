@@ -1,0 +1,34 @@
+category,configuration,train_images,val_images,seed,best_epoch,last_epoch,validation_mae_pp,ensemble_validation_mae_pp,selected
+wood,original: percentiles / 1 seed / 300 epochs,47,16,42,66,300,0.9716097116470337,0.9716097116470337,False
+wood,percentiles ensemble,47,16,42,66,366,0.9716097116470337,0.9501806497573853,True
+wood,percentiles ensemble,47,16,43,73,373,0.9263815879821777,0.9501806497573853,True
+wood,percentiles ensemble,47,16,44,83,383,1.091007113456726,0.9501806497573853,True
+wood,percentiles ensemble,47,16,45,87,387,0.9214787483215332,0.9501806497573853,True
+wood,percentiles ensemble,47,16,46,55,355,0.9386063814163208,0.9501806497573853,True
+wood,percentiles+threshold_fractions ensemble,47,16,42,40,340,1.14306640625,1.1660637855529785,False
+wood,percentiles+threshold_fractions ensemble,47,16,43,43,343,1.0832475423812866,1.1660637855529785,False
+wood,percentiles+threshold_fractions ensemble,47,16,44,47,347,1.290031909942627,1.1660637855529785,False
+wood,percentiles+threshold_fractions ensemble,47,16,45,46,346,1.1614612340927124,1.1660637855529785,False
+wood,percentiles+threshold_fractions ensemble,47,16,46,50,350,1.2014994621276855,1.1660637855529785,False
+tile,original: percentiles / 1 seed / 300 epochs,69,24,42,292,300,1.8830523490905762,1.8830523490905762,False
+tile,percentiles ensemble,69,24,42,1017,1317,1.3046857118606567,1.1909205913543701,True
+tile,percentiles ensemble,69,24,43,1119,1419,1.3223657608032227,1.1909205913543701,True
+tile,percentiles ensemble,69,24,44,1516,1816,1.3961073160171509,1.1909205913543701,True
+tile,percentiles ensemble,69,24,45,2417,2717,1.2200852632522583,1.1909205913543701,True
+tile,percentiles ensemble,69,24,46,2450,2750,1.0633779764175415,1.1909205913543701,True
+tile,percentiles+threshold_fractions ensemble,69,24,42,658,958,1.5011348724365234,1.3600682020187378,False
+tile,percentiles+threshold_fractions ensemble,69,24,43,286,586,1.530659794807434,1.3600682020187378,False
+tile,percentiles+threshold_fractions ensemble,69,24,44,291,591,1.5166136026382446,1.3600682020187378,False
+tile,percentiles+threshold_fractions ensemble,69,24,45,937,1237,1.4900349378585815,1.3600682020187378,False
+tile,percentiles+threshold_fractions ensemble,69,24,46,1064,1364,1.2336502075195312,1.3600682020187378,False
+metal_nut,original: percentiles / 1 seed / 300 epochs,69,23,42,296,300,1.5960313081741333,1.5960313081741333,False
+metal_nut,percentiles ensemble,69,23,42,1159,1459,1.477699637413025,1.4818171262741089,False
+metal_nut,percentiles ensemble,69,23,43,331,631,1.3940718173980713,1.4818171262741089,False
+metal_nut,percentiles ensemble,69,23,44,226,526,1.5301870107650757,1.4818171262741089,False
+metal_nut,percentiles ensemble,69,23,45,393,693,1.5191261768341064,1.4818171262741089,False
+metal_nut,percentiles ensemble,69,23,46,344,644,1.5261369943618774,1.4818171262741089,False
+metal_nut,percentiles+threshold_fractions ensemble,69,23,42,289,589,1.2468339204788208,1.1447800397872925,True
+metal_nut,percentiles+threshold_fractions ensemble,69,23,43,628,928,1.1860545873641968,1.1447800397872925,True
+metal_nut,percentiles+threshold_fractions ensemble,69,23,44,278,578,1.2652653455734253,1.1447800397872925,True
+metal_nut,percentiles+threshold_fractions ensemble,69,23,45,1423,1723,0.9996891021728516,1.1447800397872925,True
+metal_nut,percentiles+threshold_fractions ensemble,69,23,46,762,1062,1.164854645729065,1.1447800397872925,True

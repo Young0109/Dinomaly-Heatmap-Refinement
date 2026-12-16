@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+.runs/
+.venv-inference/
+
+web/node_modules/
+web/dist/
+
+# Local data, upstream code and pretrained weights
+/mvtec_anomaly_detection/
+/Dinomaly/
+/weights/
+/data/*/*_test_*.csv
+/data/*/trial_*.png
+.env
+*.pyc

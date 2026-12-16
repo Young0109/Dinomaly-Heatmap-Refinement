@@ -1,0 +1,22 @@
+feature,standardized_coefficient
+log CNN v2 components,-0.38248751291654204
+is wood,-0.3352582267372937
+log CNN v2 area,-0.33099893205712455
+log |v2 - baseline|,-0.31437111249442495
+is tile,0.30143645831897664
+log CNN v2 uncertain border,-0.2862592175274722
+CNN v2 largest-component share,-0.21804759994892095
+heatmap mean,0.1923532448048478
+type margin,0.1776501491734648
+type entropy,0.138749917579693
+heatmap max,-0.11784384896959922
+heatmap p99,-0.11481497307486585
+log |v2 - area MLP|,-0.11398670778441584
+type is reported,-0.10748836582694585
+log |v2 - v1|,-0.09603940840751347
+type top probability,0.07150996495852868
+log spread of 4 estimates,0.04373634489771591
+CNN v2 mean probability in mask,-0.011187989288184359
+log area MLP estimate,0.0023054844007295047
+log number of types,0.00017588251848768668
+is metal nut,-0.00017588251848733687
